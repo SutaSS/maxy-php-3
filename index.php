@@ -1,4 +1,4 @@
-<?php include 'config/koneksi.php'; ?>
+<?php include 'koneksi.php'; ?>
 <!DOCTYPE html>
 <html>
 
